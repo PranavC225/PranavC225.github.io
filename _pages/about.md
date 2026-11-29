@@ -26,6 +26,7 @@ Featured projects
 - **[family_tasks](/portfolio/family-tasks/)**: server-rendered FastAPI + HTMX shared task list with Web Push reminders, running scale-to-zero on Google Cloud Run.
 
 **Hackathons (2026):**
+- **[Phish Detonator](/portfolio/phish-detonator/)**: Vultr Agent Runtime Hackathon. An agent opens suspicious links in disposable gVisor sandboxes, asks a person before submitting a decoy login, and blocks phishing links with evidence that code verifies. I built the sandboxes, VM infrastructure and orchestrator.
 - **[TrustSpan](/portfolio/trustspan/)**: rates how deep the evidence behind a longevity claim goes, using deterministic rules over real publications and clinical trials, with an AI summary that explains the rating but never sets it.
 - **[VetClaim Assist](/portfolio/vetclaim-assist/)**: underwriting support for a Folksam pet insurance challenge. The AI reads veterinary records, a rules engine proposes reservations, and a person signs.
 - **[Uniplay Swedish Explorer](/portfolio/uniplay-swedish-explorer/)**: mobile-first browser game for learning everyday Swedish on a Stockholm map. I built the ICA store and the multiplayer quick-chat.
