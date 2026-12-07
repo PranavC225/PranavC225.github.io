@@ -5,7 +5,7 @@ collection: portfolio
 ---
 
 **Stack:** JavaScript · LLM via OpenRouter · ETIM classification (bSDD) · Plain-JS web UI
-**Repo:** private (team repository)
+**Repo:** [github.com/PranavC225/Ahlsell-hackathon](https://github.com/PranavC225/Ahlsell-hackathon) (code only; the organisers' tender documents and catalogue data are not included)
 **Event:** Ahlsell & Microsoft AI Blueprint Hackathon, 2026, hosted with 2Hero. Third place. I led the team.
 
 ## Problem
